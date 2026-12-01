@@ -1,0 +1,11 @@
+rule_ref,title,sigma_uuid,sysmon_event_id,logsource,cohort
+R01,File Encoded To Base64 Via Certutil.EXE,e62a9f0c-ca1e-46b2-85d5-a6da77f86d1a,1,process_creation,pilot
+R02,Base64 Encoded PowerShell Command Detected,e32d4572-9826-4738-b651-95fa63747e8a,1,process_creation,pilot
+R03,Potential Defense Evasion Via Rename Of Highly Relevant Binaries,0ba1da6d-b6ce-4366-828c-18826c9de23e,1,process_creation,pilot
+R04,Installation of TeamViewer Desktop,9711de76-5d4f-4c50-a94f-21e4e8f8384d,11,file_event,pilot
+R05,Disable Administrative Share Creation at Startup,c7dcacd0-cc59-4004-b0a4-1d6cdebe6f3e,13,registry_set,pilot
+R06,DNS Query To Remote Access Software Domain From Non-Browser App,4d07b1f4-cb00-4470-b9f8-b0191d48ff52,22,dns_query,expansion
+R07,Outbound Network Connection Initiated By Script Interpreter,992a6cae-db6a-43c8-9cec-76d7195c96fc,3,network_connection,expansion
+R08,Disable Microsoft Defender Firewall via Registry,974515da-6cc5-4c95-ae65-f97f9150ec7f,13,registry_set,expansion
+R09,Default RDP Port Changed to Non Standard Port,509e84b9-a71a-40e0-834f-05470369bd1e,13,registry_set,expansion
+R10,PUA - RemCom Default Named Pipe,d36f87ea-c403-44d2-aa79-1a0ac7c24456,17,pipe_created,expansion
