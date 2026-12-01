@@ -1,0 +1,1 @@
+intake_id,collector,rule_refs,source_org,source_url,source_license,parent_capture_id,raw_filename,raw_sha256,event_provider,event_id,window_locator,candidate_label,label_evidence,required_fields_status,baseline_match_status,partition,review_status,notes
