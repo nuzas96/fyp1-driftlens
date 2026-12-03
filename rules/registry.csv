@@ -5,7 +5,7 @@ R03,Potential Defense Evasion Via Rename Of Highly Relevant Binaries,0ba1da6d-b6
 R04,Installation of TeamViewer Desktop,9711de76-5d4f-4c50-a94f-21e4e8f8384d,11,file_event,pilot
 R05,Disable Administrative Share Creation at Startup,c7dcacd0-cc59-4004-b0a4-1d6cdebe6f3e,13,registry_set,pilot
 R06,DNS Query To Remote Access Software Domain From Non-Browser App,4d07b1f4-cb00-4470-b9f8-b0191d48ff52,22,dns_query,expansion
-R07,Outbound Network Connection Initiated By Script Interpreter,992a6cae-db6a-43c8-9cec-76d7195c96fc,3,network_connection,expansion
+R07,Suspicious Network Command,a29c1813-ab1f-4dde-b489-330b952e91ae,1,process_creation,expansion
 R08,Disable Microsoft Defender Firewall via Registry,974515da-6cc5-4c95-ae65-f97f9150ec7f,13,registry_set,expansion
 R09,Default RDP Port Changed to Non Standard Port,509e84b9-a71a-40e0-834f-05470369bd1e,13,registry_set,expansion
-R10,PUA - RemCom Default Named Pipe,d36f87ea-c403-44d2-aa79-1a0ac7c24456,17,pipe_created,expansion
+R10,PsExec Default Named Pipe,f3f3a972-f982-40ad-b63c-bca6afdfad7c,17,pipe_created,expansion

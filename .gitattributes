@@ -1,0 +1,4 @@
+# Immutable Sigma imports: retain exact upstream LF bytes, regardless of core.autocrlf.
+rules/original/*.yml -text -eol -filter -ident -working-tree-encoding
+# Historical evidence: retain exact CRLF bytes; never normalize on add or checkout.
+rules/retired/**/*.yml -text -eol -filter -ident -working-tree-encoding

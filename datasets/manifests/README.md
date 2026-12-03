@@ -1,3 +1,3 @@
-# Reviewed public metadata
+# Sanitized aggregate dataset coverage
 
-Reserved for reviewed non-sensitive source metadata. No raw captures, protected labels, private oracles or held-out feedback. No accepted dataset is supplied in this initialization.
+coverage.csv contains ten aggregate rule rows from the accepted Phase 20 results, without native event locators, host identities, labels or partition assignments. Counts refer to fidelity observations, recommendations and capped nominations, not independent captures or approved evaluation. Approved held-out counts remain zero. Raw sources and private evidence are excluded. See ../../docs/research-status.md.

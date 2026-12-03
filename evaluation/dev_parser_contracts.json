@@ -1,0 +1,186 @@
+{
+  "C01": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "aliases": [
+      {
+        "source": "collector.CommandLine",
+        "target": "CommandLine"
+      }
+    ]
+  },
+  "C02": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "aliases": [
+      {
+        "source": "collector.CommandLine",
+        "target": "CommandLine"
+      }
+    ]
+  },
+  "C03": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "aliases": [
+      {
+        "source": "collector.Image",
+        "target": "Image"
+      }
+    ]
+  },
+  "C04": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "aliases": [
+      {
+        "source": "collector.TargetFilename",
+        "target": "TargetFilename"
+      }
+    ]
+  },
+  "C05": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "aliases": [
+      {
+        "source": "collector.TargetObject",
+        "target": "TargetObject"
+      }
+    ]
+  },
+  "C06": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "aliases": [
+      {
+        "source": "collector.QueryName",
+        "target": "QueryName"
+      }
+    ]
+  },
+  "C07": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "aliases": [
+      {
+        "source": "collector.CommandLine",
+        "target": "CommandLine"
+      }
+    ]
+  },
+  "C08": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "aliases": [
+      {
+        "source": "collector.TargetObject",
+        "target": "TargetObject"
+      }
+    ]
+  },
+  "C09": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "aliases": [
+      {
+        "source": "collector.TargetObject",
+        "target": "TargetObject"
+      }
+    ]
+  },
+  "C10": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "aliases": [
+      {
+        "source": "collector.PipeName",
+        "target": "PipeName"
+      }
+    ]
+  },
+  "C11": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C12": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C13": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C14": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C15": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C16": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C17": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "registry_type": "DWORD"
+  },
+  "C18": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "registry_type": "DWORD"
+  },
+  "C19": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "registry_type": "DWORD"
+  },
+  "C20": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration",
+    "registry_type": "DWORD"
+  },
+  "C21": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C22": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C23": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C24": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C25": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C26": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C27": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C28": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C29": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  },
+  "C30": {
+    "trust": "LOCAL_PINNED_PARSER_CONTRACT",
+    "scope": "controlled DEV parser contract, not a claim of natural collector configuration"
+  }
+}

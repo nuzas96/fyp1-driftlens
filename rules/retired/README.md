@@ -1,0 +1,3 @@
+# Retired rules — historical only
+
+The two original R07/R10 definitions are preserved byte-for-byte as historical CRLF imports with a separate source_manifest.csv. Its historical_file_sha256 identifies stored bytes; sha256 and git_blob_sha identify the pinned upstream LF representation. The local research workspace retains the complete Phase 17 baseline and all historical results. These files are not active registry members and their observations are never attributed to replacements. Their original author metadata, pinned upstream provenance and the DRL-1.1 license at ../original/LICENSE.Detection.Rules.md apply.
